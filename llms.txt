@@ -1,0 +1,57 @@
+# ToolsBunny
+
+> ToolsBunny is an India-based, fully managed AI workforce company. It builds, deploys and manages 13 AI employees (Arjun, the AI Workforce Manager, plus 12 department specialists) for businesses. Customers keep control: sensitive actions such as payments, refunds, purchases and publishing need human approval. Pricing is quoted after a free consultation; there is no public price list.
+
+Key facts:
+- Service type: managed AI employees for finance, sales, marketing, HR, operations, purchasing, inventory, support, IT, compliance, admin and analytics.
+- Packages: Individual Employee (1 + Arjun), Team Workforce (3-5 + Arjun), Complete Workforce (all 12 + Arjun).
+- Not a chatbot company, prompt marketplace or self-service workflow builder.
+- Contact: hello@toolsbunny.com
+
+## Core pages
+- [Home](https://toolsbunny.com/): Overview of ToolsBunny and its 13 AI employees
+- [How it works](https://toolsbunny.com/how-it-works/): Discovery, build, deploy and manage process
+- [Pricing](https://toolsbunny.com/pricing/): Get a quote: pricing is scoped after a free consultation
+- [FAQs](https://toolsbunny.com/faqs/): Approvals, data ownership, integrations, fees
+- [Security](https://toolsbunny.com/security/): Access control, data separation, approvals
+- [Human vs AI](https://toolsbunny.com/human-vs-ai/): What people keep and what AI handles
+- [About](https://toolsbunny.com/about/): Mission, principles and what ToolsBunny is not
+
+## Guides
+- [Why more leads will not fix a leaky business](https://toolsbunny.com/learn/business-leaks-ai-employees/): The everyday internal leaks that cap growth and which AI employees plug them
+- [What is a managed AI workforce?](https://toolsbunny.com/learn/what-is-a-managed-ai-workforce/)
+- [AI employees vs chatbots, automation tools and agencies](https://toolsbunny.com/learn/ai-employees-vs-chatbots-vs-automation/)
+
+## AI employees
+- [Aditi, AI HR Executive](https://toolsbunny.com/ai-employees/aditi/): Organises candidates, onboarding and routine HR paperwork. Faster hiring admin, more time for people.
+- [Advait, AI Compliance Assistant](https://toolsbunny.com/ai-employees/advait/): Organises contracts and documents and keeps renewal dates visible. No missed renewals or buried clauses.
+- [Ananya, AI Admin Executive](https://toolsbunny.com/ai-employees/ananya/): Takes care of routine office requests, bookings and renewals. Admin handled without interrupting the team.
+- [Arjun, AI Workforce Manager](https://toolsbunny.com/ai-employees/arjun/): Receives requests, assigns work and keeps every department in step. One point of contact instead of twelve.
+- [Dev, AI Business Analyst](https://toolsbunny.com/ai-employees/dev/): Brings data together and explains what is changing in the business. Decisions based on one clear picture.
+- [Ishaan, AI IT Helpdesk Executive](https://toolsbunny.com/ai-employees/ishaan/): Handles IT tickets and keeps device and licence records tidy. Staff get help quickly; IT stays organised.
+- [Kabir, AI Inventory Executive](https://toolsbunny.com/ai-employees/kabir/): Watches stock levels and raises alerts before problems reach customers. Fewer stock-outs and less dead stock.
+- [Kavya, AI Accountant](https://toolsbunny.com/ai-employees/kavya/): Reads invoices, organises expenses and prepares finance summaries. Cleaner books with less manual entry.
+- [Meera, AI Marketing Executive](https://toolsbunny.com/ai-employees/meera/): Researches markets and competitors and prepares campaign material. Consistent marketing output with your sign-off.
+- [Neha, AI Purchase Executive](https://toolsbunny.com/ai-employees/neha/): Researches suppliers, collects quotes and drafts purchase paperwork. Better prices through organised comparison.
+- [Priya, AI Customer Support Executive](https://toolsbunny.com/ai-employees/priya/): Answers customers using approved information and escalates what needs a person. Quicker replies, consistent answers.
+- [Rohan, AI Sales Executive](https://toolsbunny.com/ai-employees/rohan/): Captures leads, keeps the pipeline current and never misses a follow-up. Fewer lost leads and a visible pipeline.
+- [Vikram, AI Operations Executive](https://toolsbunny.com/ai-employees/vikram/): Tracks tasks and deadlines and points out where work is stuck. Operations that run on visibility, not chasing.
+
+## Industries
+- [E-commerce and online sellers](https://toolsbunny.com/industries/ecommerce/)
+- [Hospitals & Clinics](https://toolsbunny.com/industries/hospitals/)
+- [Logistics and transport](https://toolsbunny.com/industries/logistics/)
+- [Manufacturing](https://toolsbunny.com/industries/manufacturing/)
+- [Professional services and agencies](https://toolsbunny.com/industries/professional-services/)
+- [Real estate](https://toolsbunny.com/industries/real-estate/)
+- [Retail and supermarkets](https://toolsbunny.com/industries/retail/)
+- [Wholesale and distribution](https://toolsbunny.com/industries/wholesale/)
+
+## Optional
+- [Full text version](https://toolsbunny.com/llms-full.txt)
+- [Book a free consultation](https://toolsbunny.com/book-a-consultation/)
+- [Sitemap](https://toolsbunny.com/sitemap.xml)
+
+## Social
+- Instagram: https://www.instagram.com/toolsbunny_insta
+- LinkedIn: https://www.linkedin.com/company/toolsbunnyconnect

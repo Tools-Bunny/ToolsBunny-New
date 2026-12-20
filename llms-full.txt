@@ -1,0 +1,187 @@
+# ToolsBunny: full reference
+
+Source: https://toolsbunny.com/ . Last updated 2026-12-20. Pricing is quoted after a free consultation; there is no public price list.
+
+## What ToolsBunny is
+ToolsBunny is a fully managed AI workforce company based in India. It builds, deploys and manages digital (AI) employees for business functions, with human oversight. It is not a generic chatbot company, a prompt marketplace or a self-service workflow builder.
+
+## How it works
+1. Discover: learn the business, tools and processes.
+2. Build: set up employees and connect software.
+3. Deploy: test, then go live with agreed approval rules.
+4. Manage: monitor, fix and improve; the client approves sensitive actions.
+Timelines depend on processes, integrations and requirements; a plan is given after discovery.
+
+## The idea behind it: internal leaks
+Growth is capped by what leaks out of a business as much as by what comes in. Late replies, slipped follow-ups, unchased payments, stock surprises, work stuck between teams, missed compliance dates, admin overload and late reports are small, daily leaks. ToolsBunny finds them during process analysis and chooses AI employees to plug them first: Priya (late replies), Rohan (follow-ups), Kavya (payments), Kabir (stock), Vikram (stuck work), Advait (compliance dates), Ananya (admin) and Dev (reporting). It does not promise more leads or sales, and it will not fix a business whose real problem is demand. Guide: https://toolsbunny.com/learn/business-leaks-ai-employees/
+
+## Execution levels
+- Automatic: approved, low-risk tasks.
+- Human approval required: the AI prepares the action and a person approves it (payments, purchases, refunds, publishing, ad spend, discounts, hiring decisions, privileged access changes).
+- Human-only: stays with qualified people.
+
+## Packages and pricing
+- Individual Employee: 1 department employee + Arjun
+- Team Workforce: 3-5 department employees + Arjun
+- Complete Workforce: All 12 department employees + Arjun
+
+Every package includes Arjun and a fully managed service. ToolsBunny does not publish a price list: pricing is quoted after a free consultation and depends on scope. Third-party software costs, custom integrations, dedicated infrastructure, high-volume processing and extended support may be charged separately. Usage is not unlimited.
+
+## AI employees
+### Aditi, AI HR Executive
+URL: https://toolsbunny.com/ai-employees/aditi/
+Department: People
+Organises candidates, onboarding and routine HR paperwork. Faster hiring admin, more time for people.
+
+### Advait, AI Compliance Assistant
+URL: https://toolsbunny.com/ai-employees/advait/
+Department: Compliance
+Organises contracts and documents and keeps renewal dates visible. No missed renewals or buried clauses.
+
+### Ananya, AI Admin Executive
+URL: https://toolsbunny.com/ai-employees/ananya/
+Department: Administration
+Takes care of routine office requests, bookings and renewals. Admin handled without interrupting the team.
+
+### Arjun, AI Workforce Manager
+URL: https://toolsbunny.com/ai-employees/arjun/
+Department: Leadership
+Receives requests, assigns work and keeps every department in step. One point of contact instead of twelve.
+
+### Dev, AI Business Analyst
+URL: https://toolsbunny.com/ai-employees/dev/
+Department: Analytics
+Brings data together and explains what is changing in the business. Decisions based on one clear picture.
+
+### Ishaan, AI IT Helpdesk Executive
+URL: https://toolsbunny.com/ai-employees/ishaan/
+Department: IT
+Handles IT tickets and keeps device and licence records tidy. Staff get help quickly; IT stays organised.
+
+### Kabir, AI Inventory Executive
+URL: https://toolsbunny.com/ai-employees/kabir/
+Department: Inventory
+Watches stock levels and raises alerts before problems reach customers. Fewer stock-outs and less dead stock.
+
+### Kavya, AI Accountant
+URL: https://toolsbunny.com/ai-employees/kavya/
+Department: Finance
+Reads invoices, organises expenses and prepares finance summaries. Cleaner books with less manual entry.
+
+### Meera, AI Marketing Executive
+URL: https://toolsbunny.com/ai-employees/meera/
+Department: Marketing
+Researches markets and competitors and prepares campaign material. Consistent marketing output with your sign-off.
+
+### Neha, AI Purchase Executive
+URL: https://toolsbunny.com/ai-employees/neha/
+Department: Procurement
+Researches suppliers, collects quotes and drafts purchase paperwork. Better prices through organised comparison.
+
+### Priya, AI Customer Support Executive
+URL: https://toolsbunny.com/ai-employees/priya/
+Department: Customer Support
+Answers customers using approved information and escalates what needs a person. Quicker replies, consistent answers.
+
+### Rohan, AI Sales Executive
+URL: https://toolsbunny.com/ai-employees/rohan/
+Department: Sales
+Captures leads, keeps the pipeline current and never misses a follow-up. Fewer lost leads and a visible pipeline.
+
+### Vikram, AI Operations Executive
+URL: https://toolsbunny.com/ai-employees/vikram/
+Department: Operations
+Tracks tasks and deadlines and points out where work is stuck. Operations that run on visibility, not chasing.
+
+## Industries served (8)
+- E-commerce and online sellers: https://toolsbunny.com/industries/ecommerce/
+- Hospitals & Clinics: https://toolsbunny.com/industries/hospitals/
+- Logistics and transport: https://toolsbunny.com/industries/logistics/
+- Manufacturing: https://toolsbunny.com/industries/manufacturing/
+- Professional services and agencies: https://toolsbunny.com/industries/professional-services/
+- Real estate: https://toolsbunny.com/industries/real-estate/
+- Retail and supermarkets: https://toolsbunny.com/industries/retail/
+- Wholesale and distribution: https://toolsbunny.com/industries/wholesale/
+
+## Frequently asked questions
+**What is ToolsBunny?**
+A managed AI workforce company. We build, deploy and manage digital employees for your business.
+
+**What is a managed AI workforce?**
+A team of AI-powered employees across departments, set up and run by us, with your approval on important decisions.
+
+**Are these AI employees or chatbots?**
+They are specialised employees that do defined work across your software, not only chat. Some, like Priya, do talk to customers.
+
+**Do I need technical knowledge?**
+No. You share business information, authorise integrations and approve key decisions.
+
+**Do I need to build automations myself?**
+No. We build and maintain them.
+
+**What does Arjun do?**
+Arjun receives requests, breaks them into tasks, assigns them, monitors progress, tracks approvals and escalates problems.
+
+**Can I hire one AI employee?**
+Yes. The Individual Employee package includes one department employee and Arjun.
+
+**Can I hire multiple employees?**
+Yes. Choose a Team Workforce of 3–5 employees or the Complete Workforce of all 12 department employees, plus Arjun.
+
+**Can ToolsBunny connect with existing software?**
+We connect supported business software. We confirm what is possible for your tools during consultation.
+
+**How long does implementation take?**
+It depends on your processes, integrations and requirements. We give a plan after discovery rather than a fixed promise.
+
+**What happens if a workflow fails?**
+We monitor workflows, troubleshoot, and escalate to you when a decision or access is needed.
+
+**Can AI employees make independent decisions?**
+They act within permissions you agree. Decisions outside those limits go to a person.
+
+**Which actions require approval?**
+Sensitive actions such as payments, purchases, refunds, publishing, ad spend, discounts, hiring decisions and privileged access changes.
+
+**What is included in the monthly fee?**
+Monitoring, maintenance, troubleshooting, support and agreed improvements. Third-party software and usage costs may be separate.
+
+**How do I get started?**
+Book a free consultation and tell us how your business works.
+
+**Who is ToolsBunny for?**
+SMEs, growing businesses, e-commerce companies, agencies, manufacturers, distributors, retail and service businesses and startups with repetitive work and existing digital software.
+
+**What do I need to provide?**
+Accurate business information, your processes, SOPs and policies, authorised software access and approvals for sensitive actions. You keep third-party subscriptions unless the contract says otherwise.
+
+**How do you get access to my software?**
+Through OAuth, official API connections, approved service accounts or secure credential exchange. We do not casually collect passwords over WhatsApp or ordinary email.
+
+**Who owns my data?**
+You keep ownership of your business data as set out in the agreement. We receive only the permissions needed to deliver the service. Retention, deletion, export and termination handling are defined in the agreement.
+
+**Is my data kept separate from other clients?**
+Our design keeps each client's records, credentials and knowledge separate, with server-side permission checks. Details are confirmed per deployment.
+
+**What if an AI employee makes a mistake?**
+Outputs are validated, sensitive actions need approval, workflows are tested before go-live and activity is monitored. Where possible, actions are reversible.
+
+**Is Advait a lawyer?**
+No. Advait organises documents, flags clauses and tracks renewals. Legal interpretation, disputes and signing need a qualified human.
+
+**Is usage unlimited?**
+No. Each agreement defines included usage, integrations, workflow changes and support. Exceptional usage or extra development is priced separately.
+
+**Do you offer dedicated infrastructure?**
+For enterprise clients where it is justified, a dedicated environment can be offered as a separate, priced option.
+
+**Are third-party software costs included?**
+Not unless your agreement says so. Subscriptions and usage fees of your own tools usually stay with you.
+
+**Will I see what the workforce is doing?**
+You receive regular performance reports. Report content and frequency are agreed in your service scope.
+
+## Social
+- Instagram: https://www.instagram.com/toolsbunny_insta
+- LinkedIn: https://www.linkedin.com/company/toolsbunnyconnect
