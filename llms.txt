@@ -18,9 +18,27 @@ Key facts:
 - [About](https://toolsbunny.com/about/): Mission, principles and what ToolsBunny is not
 
 ## Guides
-- [Why more leads will not fix a leaky business](https://toolsbunny.com/learn/business-leaks-ai-employees/): The everyday internal leaks that cap growth and which AI employees plug them
+- [Why more leads & sales will not fix a leaky business](https://toolsbunny.com/learn/business-leaks-ai-employees/): The everyday internal leaks that cap growth and which AI employees plug them
 - [What is a managed AI workforce?](https://toolsbunny.com/learn/what-is-a-managed-ai-workforce/)
 - [AI employees vs chatbots, automation tools and agencies](https://toolsbunny.com/learn/ai-employees-vs-chatbots-vs-automation/)
+
+## Solutions (by problem)
+- [Hire AI employees in India: how it works and what you get](https://toolsbunny.com/solutions/hire-ai-employees-in-india/): Hire AI employees in India for sales, support, accounts, inventory and more. ToolsBunny builds, runs and manages them. You approve key decisions.
+- [AI employees for small business in India: where to start](https://toolsbunny.com/solutions/ai-employees-for-small-business-india/): Which AI employees suit a small business in India? See what each does, what stays with you and how to start with one role.
+- [AI employee vs hiring a full-time employee in India](https://toolsbunny.com/solutions/ai-employee-vs-full-time-employee-india/): AI employee or full-time hire? Compare availability, consistency, approvals and what people still do better. A plain India-focused comparison.
+- [How to follow up with every lead automatically (AI sales executive for India)](https://toolsbunny.com/solutions/ai-sales-follow-up-for-small-business-india/): Stop losing warm leads to slow follow-up. Rohan, an AI sales executive, logs every lead, sends authorised follow-ups and keeps your pipeline current.
+- [AI customer support on WhatsApp, email and web for Indian businesses](https://toolsbunny.com/solutions/ai-whatsapp-customer-support-india/): Answer website, email and WhatsApp enquiries faster. Priya, an AI customer support executive, replies from approved information and escalates the rest.
+- [AI invoice processing and expense tracking for small businesses in India](https://toolsbunny.com/solutions/ai-invoice-processing-for-small-business-india/): Cut manual entry. Kavya, an AI accountant, reads invoices, categorises expenses, matches bank transactions and flags duplicates for your approval.
+- [How to chase unpaid invoices and late payments without the awkwardness](https://toolsbunny.com/solutions/how-to-chase-unpaid-invoices-and-late-payments/): Late payments quietly drain cash. Learn a simple routine to track outstanding invoices and send reminders, and how an AI accountant runs it for you.
+- [How to avoid stock-outs and dead stock with AI inventory alerts](https://toolsbunny.com/solutions/ai-inventory-alerts-to-prevent-stock-outs/): Avoid stock-outs and dead stock. Kabir, an AI inventory executive, watches stock levels, raises reorder alerts and flags slow-moving items.
+- [AI for supplier quote comparison and purchase orders in India](https://toolsbunny.com/solutions/ai-supplier-quotes-and-purchase-orders-india/): Compare supplier quotes and prepare purchase orders faster. Neha, an AI purchase executive, organises the comparison and you approve every order.
+- [How to track contract renewals and compliance deadlines with AI](https://toolsbunny.com/solutions/ai-contract-and-compliance-renewal-tracking-india/): Never miss a renewal or deadline. Advait, an AI compliance assistant, organises documents and keeps compliance dates visible. Not legal advice.
+- [AI HR assistant for hiring admin and onboarding in India](https://toolsbunny.com/solutions/ai-hr-assistant-for-hiring-and-onboarding-india/): Speed up hiring admin and onboarding. Aditi, an AI HR executive, organises applications, schedules interviews and tracks leave. People make the decisions.
+- [AI IT helpdesk for small and growing teams](https://toolsbunny.com/solutions/ai-it-helpdesk-for-small-business/): Get staff IT help fast. Ishaan, an AI IT helpdesk executive, triages tickets, suggests fixes and tracks licences. Privileged access stays with you.
+- [AI admin assistant: reduce office paperwork and scheduling](https://toolsbunny.com/solutions/ai-admin-assistant-for-small-business-india/): Reduce office admin. Ananya, an AI admin executive, sorts email, drafts replies, schedules meetings and keeps records. You approve what goes out.
+- [AI business reports and KPI dashboards for business owners](https://toolsbunny.com/solutions/ai-business-reports-for-owners-india/): Get regular KPI reports without manual compiling. Dev, an AI business analyst, brings your data together and explains what is changing.
+- [AI marketing assistant for small business: research, content and campaigns](https://toolsbunny.com/solutions/ai-marketing-assistant-for-small-business-india/): Consistent marketing output with your sign-off. Meera, an AI marketing executive, researches competitors and drafts content calendars and campaigns.
+- [How to find delayed orders and stuck tasks with AI operations tracking](https://toolsbunny.com/solutions/ai-operations-tracking-delayed-orders-india/): See where work is stuck. Vikram, an AI operations executive, tracks tasks and deadlines, flags delayed orders and sends reminders.
 
 ## AI employees
 - [Aditi, AI HR Executive](https://toolsbunny.com/ai-employees/aditi/): Organises candidates, onboarding and routine HR paperwork. Faster hiring admin, more time for people.
