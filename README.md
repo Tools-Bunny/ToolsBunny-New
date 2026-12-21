@@ -39,35 +39,9 @@ Cloudflare Pages serves `404.html` automatically and applies `_headers`.
 
 The contact form, consultation form and "Book a call" pop-up POST JSON (as `text/plain`) to a Google Apps Script web app. The URL is set in `site.js` (`TB_EP`) and in the `data-ep` attribute of `contact/index.html` and `book-a-consultation/index.html`.
 
-Hardened Apps Script (bound to your Google Sheet). The script URL is public by nature (it is in the page source), so the server must not trust the browser. This version rejects bots and oversized input, blocks spreadsheet formula injection (`=`, `+`, `-`, `@` at the start of a cell), and rate-limits by email:
+Every form collects a **mobile number** (`phone`): the contact form, the consultation form and the "Book a call" pop-up. `site.js` validates it (`tbPhone`) and sends it normalised as `+91XXXXXXXXXX` (international numbers keep their country code).
 
-```js
-var MAX = {name:100, email:254, company:150, phone:30, message:2000, form:30, page:200};
-function clean_(v, max){
-  v = String(v == null ? '' : v).replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, '').trim().slice(0, max);
-  return /^[=+\-@\t\r]/.test(v) ? "'" + v : v;   // neutralise formulas
-}
-function doPost(e){
-  try {
-    var d = JSON.parse((e && e.postData && e.postData.contents) || '{}');
-    if (d.website) return out_('ok');                               // honeypot filled: silently drop
-    var email = clean_(d.email, MAX.email);
-    if (!clean_(d.name, MAX.name) || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return out_('invalid');
-    var cache = CacheService.getScriptCache(), key = 'rl_' + email.toLowerCase();
-    if (cache.get(key)) return out_('slow-down');                   // 1 submission / email / 60 s
-    cache.put(key, '1', 60);
-    var lock = LockService.getScriptLock(); lock.waitLock(10000);
-    try {
-      SpreadsheetApp.getActiveSpreadsheet().getActiveSheet().appendRow([
-        new Date(), clean_(d.name, MAX.name), email, clean_(d.company, MAX.company), clean_(d.phone, MAX.phone),
-        clean_(d.message || d.challenges, MAX.message), clean_(d.form, MAX.form), clean_(d.page, MAX.page)
-      ]);
-    } finally { lock.releaseLock(); }
-    return out_('ok');
-  } catch (err) { return out_('error'); }
-}
-function out_(s){ return ContentService.createTextOutput(s); }
-```
+The backend is one Apps Script bound to the Google Sheet, shared with the CRM. It lives outside this repo (the script URL is public by nature, so the server never trusts the browser): it rejects bots and oversized input, blocks spreadsheet formula injection, rate-limits by email, finds sheet columns by header name, and serves the CRM (`CRM_PASSWORD` is kept in Script properties, not in code). Keep a copy of `Code.gs` in your private notes or a private repo.
 
 Deploy as **Web app**: Execute as *Me*, access *Anyone*, and use the `/exec` URL. If you change the script URL, update it in all three places above. Redeploy as a **new version** after every script edit, or the old code keeps running.
 
